@@ -1,0 +1,14 @@
+android-tools
+bitwarden
+chromium
+code
+dnsmasq
+edk2-ovmf
+libvirt
+qbittorrent
+qemu-desktop
+steam
+swtpm
+telegram-desktop
+virt-manager
+vlc

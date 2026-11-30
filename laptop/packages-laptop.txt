@@ -1,0 +1,7 @@
+amd-ucode
+bluedevil
+bluez-utils
+fprintd
+power-profiles-daemon
+vulkan-radeon
+wpa_supplicant
