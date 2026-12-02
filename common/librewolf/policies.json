@@ -7,6 +7,10 @@
       "sponsorBlocker@ajay.app": {
         "installation_mode": "normal_installed",
         "install_url": "https://addons.mozilla.org/firefox/downloads/latest/sponsorblock/latest.xpi"
+      },
+      "{2adf0361-e6d8-4b74-b3bc-3f450e8ebb69}": {
+        "installation_mode": "normal_installed",
+        "install_url": "https://addons.mozilla.org/firefox/downloads/latest/catppuccin-mocha-blue/latest.xpi"
       }
     }
   }

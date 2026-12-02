@@ -11,7 +11,7 @@
     "color": {
       "keys": "blue",
       "title": "blue",
-      "separator": "blue"
+      "separator": "cyan"
     }
   },
   "modules": [
@@ -24,8 +24,8 @@
     { "type": "shell", "key": " Shell" },
     { "type": "de", "key": "󰧨 DE" },
     { "type": "wm", "key": "󱂬 WM" },
-    { "type": "theme", "key": "󰉼 Theme" },
-    { "type": "icons", "key": "󰀻 Icons" },
+    { "type": "theme", "key": "󰉼 Theme", "format": "{1}" },
+    { "type": "icons", "key": "󰀻 Icons", "format": "{1}" },
     { "type": "terminal", "key": " Terminal" },
     { "type": "cpu", "key": " CPU" },
     { "type": "gpu", "key": "󰢮 GPU" },

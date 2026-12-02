@@ -1,2 +1,7 @@
+catppuccin.catppuccin-vsc
+catppuccin.catppuccin-vsc-icons
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-python-envs
 yzane.markdown-pdf
 yzhang.markdown-all-in-one

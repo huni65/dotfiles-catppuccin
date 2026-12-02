@@ -131,7 +131,7 @@ fi
 echo "[6/10] Configuring core system services (SDDM, ZRAM, paccache, UFW, QEMU)..."
 sudo -v
 sudo mkdir -p /usr/share/icons/default
-printf '[Icon Theme]\nInherits=breeze_cursors\n' | sudo tee /usr/share/icons/default/index.theme > /dev/null
+printf '[Icon Theme]\nInherits=catppuccin-mocha-dark-cursors\n' | sudo tee /usr/share/icons/default/index.theme > /dev/null
 
 sudo systemctl enable sddm
 sudo systemctl enable --now paccache.timer
@@ -194,6 +194,10 @@ if [ -f "common/arch_plasma.knsv" ]; then
     konsave -r arch_plasma 2>/dev/null || true
     konsave -i common/arch_plasma.knsv
     konsave -a arch_plasma
+    if [ -d "$HOME/.icons/catppuccin-mocha-dark-cursors" ]; then
+        sudo rm -rf /usr/share/icons/catppuccin-mocha-dark-cursors
+        sudo cp -a "$HOME/.icons/catppuccin-mocha-dark-cursors" /usr/share/icons/
+    fi
 fi
 
 echo "[9/10] Configuring LibreWolf + KDE defaults..."
@@ -236,6 +240,10 @@ if [ -n "$LW_DB" ]; then
     cp common/librewolf/librewolf.overrides.cfg "$LW_ROOT/librewolf.overrides.cfg" 2>/dev/null || true
     cp common/librewolf/xulstore.json "$LW_DIR/" 2>/dev/null || true
     cp common/librewolf/search.json.mozlz4 "$LW_DIR/" 2>/dev/null || true
+    if [ -d "common/librewolf/chrome" ]; then
+        mkdir -p "$LW_DIR/chrome"
+        cp -a common/librewolf/chrome/* "$LW_DIR/chrome/"
+    fi
 else
     echo "Warning: LibreWolf profile not created yet. Open LibreWolf once and copy common/librewolf/* manually."
 fi
